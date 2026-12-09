@@ -1,0 +1,1395 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Стоматология «Сириус» в Махачкале — лечение без страха</title>
+<meta name="description" content="Современная стоматология в Махачкале. Имплантация «под ключ» от 29 700 ₽, рассрочка 0%, КТ на итальянском оборудовании. Запись в WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* ============ DESIGN TOKENS ============ */
+:root{
+  --bg:#FFFFFF;
+  --bg-soft:#F5F7FB;
+  --bg-tint:#E8F0FF;
+  --line:#E4E8F0;
+  --line-strong:#D0D6E4;
+
+  --blue:#1F5AFF;
+  --blue-hover:#0F47E0;
+  --blue-soft:#E8F0FF;
+  --navy:#0F1E4A;
+  --navy-2:#1A2A5C;
+  --sky:#60A5FA;
+
+  --red:#EF4444;
+  --red-soft:#FEF2F2;
+  --red-line:#FECACA;
+  --green:#10B981;
+  --green-soft:#ECFDF5;
+  --green-line:#A7F3D0;
+
+  --wa:#25D366;
+  --wa-hover:#1DAA53;
+  --wa-deep:#128C3D;
+
+  --ink:#0A0E1A;
+  --ink-2:#2A3244;
+  --muted:#6B7280;
+  --muted-2:#9AA1AE;
+
+  --r-xs:10px;
+  --r-sm:14px;
+  --r:20px;
+  --r-lg:28px;
+  --r-pill:999px;
+
+  --shadow-sm:0 2px 6px rgba(10,14,26,.04),0 10px 24px -14px rgba(10,14,26,.08);
+  --shadow:0 4px 12px rgba(10,14,26,.05),0 24px 48px -20px rgba(10,14,26,.14);
+  --shadow-blue:0 12px 28px -12px rgba(31,90,255,.55);
+  --shadow-wa:0 12px 28px -10px rgba(37,211,102,.55);
+
+  --container:1200px;
+  --gap-in:28px;
+  --gap-card:18px;
+  --gap-block:56px;
+  --gap-section:112px;
+
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+
+/* ============ RESET ============ */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  font-family:'Manrope',system-ui,-apple-system,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  font-size:16px;
+  line-height:1.5;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+  overflow-x:hidden;
+}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:0;background:none}
+ul{list-style:none}
+strong{font-weight:700;color:var(--ink-2)}
+
+/* ============ TYPOGRAPHY ============ */
+h1{
+  font-size:clamp(38px,5vw,68px);
+  font-weight:800;
+  line-height:1.03;
+  letter-spacing:-.03em;
+  color:var(--ink);
+}
+h2{
+  font-size:clamp(30px,3.8vw,48px);
+  font-weight:800;
+  line-height:1.06;
+  letter-spacing:-.025em;
+  color:var(--ink);
+}
+h3{
+  font-size:clamp(21px,2.2vw,25px);
+  font-weight:700;
+  line-height:1.2;
+  letter-spacing:-.015em;
+  color:var(--ink);
+}
+.accent{color:var(--blue)}
+.accent-red{color:var(--red)}
+.accent-green{color:var(--green)}
+
+.lead{
+  font-size:17px;
+  line-height:1.55;
+  color:var(--muted);
+}
+
+.eyebrow{
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  font-size:12px;
+  font-weight:700;
+  line-height:1.2;
+  letter-spacing:.1em;
+  text-transform:uppercase;
+  color:var(--ink-2);
+  margin-bottom:24px;
+}
+.eyebrow::before{
+  content:'';
+  width:6px;height:6px;border-radius:50%;
+  background:var(--blue);
+  box-shadow:0 0 0 4px rgba(31,90,255,.14);
+}
+.eyebrow.green::before{background:var(--green);box-shadow:0 0 0 4px rgba(16,185,129,.14)}
+.eyebrow.white{color:rgba(255,255,255,.85)}
+.eyebrow.white::before{background:#FFFFFF;box-shadow:0 0 0 4px rgba(255,255,255,.18)}
+
+/* ============ LAYOUT ============ */
+.container{
+  width:100%;
+  max-width:var(--container);
+  margin:0 auto;
+  padding:0 24px;
+}
+section{padding:var(--gap-section) 0}
+.section-head{max-width:760px;margin-bottom:var(--gap-block)}
+
+/* ============ BUTTONS ============ */
+.btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  padding:16px 28px;
+  border-radius:var(--r-pill);
+  font-weight:600;
+  font-size:15px;
+  line-height:1;
+  white-space:nowrap;
+  transition:transform .3s var(--ease),background .3s var(--ease),box-shadow .3s var(--ease),border-color .3s var(--ease),color .3s var(--ease);
+  will-change:transform;
+}
+.btn-primary{
+  background:var(--blue);
+  color:#FFFFFF;
+  box-shadow:var(--shadow-blue);
+}
+.btn-primary:hover{
+  background:var(--blue-hover);
+  transform:translateY(-2px);
+}
+.btn-ghost{
+  background:transparent;
+  color:var(--ink);
+  border:1px solid var(--line-strong);
+}
+.btn-ghost:hover{
+  background:var(--bg-soft);
+  border-color:var(--ink);
+}
+.btn-wa{
+  background:linear-gradient(135deg,var(--wa),var(--wa-deep));
+  color:#FFFFFF;
+  box-shadow:var(--shadow-wa);
+}
+.btn-wa:hover{
+  background:linear-gradient(135deg,var(--wa-hover),var(--wa-deep));
+  transform:translateY(-2px);
+  box-shadow:0 16px 34px -10px rgba(37,211,102,.65);
+}
+.btn-wa svg{width:20px;height:20px;flex-shrink:0}
+.btn-white{
+  background:#FFFFFF;
+  color:var(--navy);
+}
+.btn-white:hover{
+  background:var(--bg-soft);
+  transform:translateY(-2px);
+}
+
+/* Circle-arrow */
+.circle-arrow{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  width:40px;height:40px;
+  border-radius:50%;
+  border:1px solid var(--line-strong);
+  background:transparent;
+  color:var(--ink);
+  flex-shrink:0;
+  transition:background .35s var(--ease),color .35s var(--ease),transform .35s var(--ease),border-color .35s var(--ease);
+}
+.circle-arrow svg{width:16px;height:16px}
+.card:hover .circle-arrow,
+a.card:hover .circle-arrow{
+  background:var(--blue);
+  border-color:var(--blue);
+  color:#FFFFFF;
+  transform:rotate(-45deg);
+}
+
+/* ============ BULLETS ============ */
+.bullets{display:flex;flex-direction:column;gap:16px;margin-top:24px}
+.bullet{
+  display:flex;
+  gap:14px;
+  align-items:flex-start;
+  font-size:15.5px;
+  line-height:1.5;
+  color:var(--muted);
+}
+.bullet strong{display:block;color:var(--ink-2);font-weight:700;margin-bottom:2px}
+.bullet-mark{
+  width:22px;height:22px;flex-shrink:0;
+  border-radius:50%;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  margin-top:2px;
+  font-size:11px;font-weight:800;
+}
+.bullet-mark svg{width:11px;height:11px}
+.mark-blue{background:var(--blue-soft);color:var(--blue);font-size:10px;font-weight:800}
+.mark-red{background:var(--red-soft);border:1px solid var(--red-line);color:var(--red)}
+.mark-green{background:var(--green-soft);border:1px solid var(--green-line);color:var(--green)}
+.mark-sky{background:rgba(96,165,250,.16);color:var(--sky)}
+
+/* ============ CARDS ============ */
+.card{
+  position:relative;
+  border-radius:var(--r-lg);
+  padding:var(--gap-in);
+  background:#FFFFFF;
+  border:1px solid var(--line);
+  overflow:hidden;
+  transition:transform .35s var(--ease),box-shadow .35s var(--ease),border-color .35s var(--ease);
+  display:flex;
+  flex-direction:column;
+}
+.card::before{
+  content:'';
+  position:absolute;
+  top:0;left:0;right:0;
+  height:3px;
+  background:linear-gradient(90deg,var(--blue),var(--sky));
+  transform:scaleX(0);
+  transform-origin:left;
+  transition:transform .35s var(--ease);
+  z-index:3;
+}
+.card:hover{
+  transform:translateY(-5px);
+  box-shadow:var(--shadow);
+  border-color:var(--line-strong);
+}
+.card:hover::before{transform:scaleX(1)}
+.card-soft{background:var(--bg-soft)}
+.card-soft::before{background:linear-gradient(90deg,var(--green),var(--sky))}
+
+.card-art{
+  position:absolute;
+  right:-8px;
+  bottom:-8px;
+  width:170px;
+  height:170px;
+  pointer-events:none;
+  opacity:.14;
+  transition:opacity .35s var(--ease),transform .35s var(--ease);
+  z-index:0;
+}
+.card:hover .card-art{opacity:.26;transform:scale(1.06)}
+.card > *:not(.card-art){position:relative;z-index:1}
+
+/* ============ HERO ============ */
+.hero{
+  padding:88px 0 112px;
+  position:relative;
+  overflow:hidden;
+}
+.hero::after{
+  content:'';
+  position:absolute;
+  top:-200px;left:-200px;
+  width:600px;height:600px;
+  background:radial-gradient(circle,rgba(31,90,255,.06),transparent 65%);
+  pointer-events:none;
+  z-index:-1;
+}
+.hero-grid{
+  display:grid;
+  grid-template-columns:1.15fr .85fr;
+  gap:56px;
+  align-items:center;
+}
+.hero-copy .lead{max-width:520px;margin-top:24px}
+.hero-actions{
+  display:flex;
+  flex-wrap:wrap;
+  gap:14px;
+  margin-top:36px;
+}
+.hero-meta{
+  display:flex;
+  flex-wrap:wrap;
+  gap:14px;
+  margin-top:28px;
+}
+.hero-mini{
+  flex:1 1 140px;
+  padding:18px 20px;
+  border-radius:var(--r);
+  background:#FFFFFF;
+  border:1px solid var(--line);
+  box-shadow:var(--shadow-sm);
+}
+.hero-mini .num{
+  font-size:clamp(24px,2.6vw,32px);
+  font-weight:800;
+  letter-spacing:-.03em;
+  color:var(--ink);
+  line-height:1;
+  display:block;
+}
+.hero-mini .num.accent{color:var(--blue)}
+.hero-mini .lbl{
+  font-size:12px;
+  font-weight:600;
+  color:var(--muted);
+  letter-spacing:.02em;
+  margin-top:6px;
+  display:block;
+}
+
+.hero-art-wrap{
+  position:relative;
+  border-radius:var(--r-lg);
+  overflow:hidden;
+  aspect-ratio:5/6;
+  box-shadow:var(--shadow);
+  background:var(--navy);
+  isolation:isolate;
+}
+.hero-art-wrap svg{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+}
+.hero-art-wrap::after{
+  content:'';
+  position:absolute;
+  inset:0;
+  background:linear-gradient(180deg,rgba(15,30,74,.15) 0%,transparent 40%,rgba(15,30,74,.55) 100%);
+  pointer-events:none;
+  z-index:2;
+}
+.hero-badge{
+  position:absolute;
+  left:20px;
+  bottom:20px;
+  display:flex;
+  align-items:center;
+  gap:12px;
+  padding:12px 16px;
+  border-radius:16px;
+  background:rgba(255,255,255,.12);
+  backdrop-filter:blur(14px);
+  -webkit-backdrop-filter:blur(14px);
+  border:1px solid rgba(255,255,255,.22);
+  color:#FFFFFF;
+  z-index:3;
+}
+.hero-badge .stars{font-size:13px;letter-spacing:1px;color:#FFD166}
+.hero-badge .rating{font-size:16px;font-weight:800;letter-spacing:-.02em}
+.hero-badge .sub{font-size:11px;opacity:.72;font-weight:500;display:block;margin-top:2px}
+
+/* ============ SERVICES ============ */
+.services{background:var(--bg-soft)}
+.services-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:var(--gap-card);
+}
+.service-card h3{margin-bottom:6px}
+.service-card .kicker{
+  font-size:12px;
+  font-weight:700;
+  letter-spacing:.08em;
+  text-transform:uppercase;
+  color:var(--blue);
+  margin-bottom:12px;
+  display:block;
+}
+.service-card .foot{
+  margin-top:auto;
+  padding-top:22px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+}
+.service-card .foot-label{
+  font-size:13px;
+  font-weight:600;
+  color:var(--muted);
+}
+
+.price-card{
+  grid-column:1 / -1;
+  display:grid;
+  grid-template-columns:1.2fr 1fr auto;
+  gap:28px;
+  align-items:center;
+  padding:36px 40px;
+  border-radius:var(--r-lg);
+  background:var(--bg-soft);
+  border:1px solid var(--line);
+  position:relative;
+  overflow:hidden;
+  transition:box-shadow .35s var(--ease),transform .35s var(--ease);
+}
+.price-card:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.price-card .kicker{
+  font-size:12px;font-weight:700;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--green);display:block;margin-bottom:10px;
+}
+.price-card h3{font-size:clamp(22px,2.4vw,28px);margin-bottom:6px}
+.price-card .price{
+  font-size:clamp(42px,5vw,60px);
+  font-weight:800;
+  line-height:1;
+  letter-spacing:-.04em;
+  color:var(--blue);
+}
+.price-card .price small{font-size:.42em;font-weight:700;letter-spacing:-.02em;color:var(--ink);vertical-align:top;margin-right:4px}
+.price-card .price-note{font-size:14px;color:var(--muted);margin-top:8px;max-width:340px}
+.price-card .price-actions{display:flex;flex-direction:column;gap:10px;align-items:flex-end}
+
+/* ============ WHY ============ */
+.why{background:#FFFFFF}
+.why-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:var(--gap-card);
+}
+.why-col{
+  position:relative;
+  border-radius:var(--r-lg);
+  padding:36px;
+  border:1px solid var(--line);
+  background:#FFFFFF;
+  overflow:hidden;
+  transition:transform .35s var(--ease),box-shadow .35s var(--ease);
+}
+.why-col:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.why-col.pain{border-color:var(--red-line);background:var(--red-soft)}
+.why-col.gain{border-color:var(--green-line);background:var(--green-soft)}
+.why-col .why-art{
+  position:absolute;
+  right:-30px;bottom:-30px;
+  width:220px;height:220px;
+  opacity:.16;
+  pointer-events:none;
+}
+.why-col .why-head{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  margin-bottom:8px;
+}
+.why-col .badge-tag{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  font-size:11px;
+  font-weight:800;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  padding:6px 12px;
+  border-radius:var(--r-pill);
+}
+.pain .badge-tag{background:rgba(239,68,68,.12);color:var(--red)}
+.gain .badge-tag{background:rgba(16,185,129,.14);color:var(--green)}
+.pain h3{color:#7F1D1D}
+.gain h3{color:#065F46}
+.pain .bullet{color:#7C2D2D}
+.pain .bullet strong{color:#5B1616}
+.gain .bullet{color:#065F46}
+.gain .bullet strong{color:#043B2D}
+
+.why-navy{
+  grid-column:1 / -1;
+  position:relative;
+  border-radius:var(--r-lg);
+  background:var(--navy);
+  color:#FFFFFF;
+  padding:44px;
+  display:grid;
+  grid-template-columns:1.1fr 1fr;
+  gap:36px;
+  align-items:center;
+  overflow:hidden;
+  isolation:isolate;
+}
+.why-navy::before{
+  content:'';
+  position:absolute;
+  top:-120px;right:-120px;
+  width:420px;height:420px;
+  background:radial-gradient(circle,rgba(31,90,255,.35),transparent 65%);
+  pointer-events:none;
+  z-index:0;
+}
+.why-navy .navy-art{
+  position:absolute;
+  right:-40px;bottom:-40px;
+  width:340px;height:340px;
+  opacity:.22;
+  pointer-events:none;
+  z-index:0;
+}
+.why-navy > *{position:relative;z-index:1}
+.why-navy .hero-num{
+  font-size:clamp(72px,9vw,120px);
+  font-weight:800;
+  letter-spacing:-.05em;
+  line-height:.95;
+  color:#FFFFFF;
+  display:flex;
+  align-items:baseline;
+  gap:16px;
+}
+.why-navy .hero-num .stars{color:#FFD166;font-size:.38em;letter-spacing:.04em}
+.why-navy .num-sub{
+  font-size:15px;
+  color:var(--muted-2);
+  margin-top:12px;
+  max-width:340px;
+  line-height:1.55;
+}
+.why-navy .navy-points{
+  display:grid;
+  grid-template-columns:1fr;
+  gap:16px;
+}
+.why-navy .navy-point{
+  display:flex;
+  align-items:flex-start;
+  gap:14px;
+  padding:16px;
+  border-radius:var(--r-sm);
+  background:rgba(255,255,255,.04);
+  border:1px solid rgba(255,255,255,.08);
+}
+.why-navy .navy-point .bullet-mark{margin-top:1px}
+.why-navy .navy-point strong{color:#FFFFFF;display:block;margin-bottom:2px}
+.why-navy .navy-point span{color:var(--muted-2);font-size:13.5px;line-height:1.5}
+
+/* ============ CONTACT ============ */
+.contact{background:#FFFFFF}
+.contact-banner{
+  position:relative;
+  border-radius:var(--r-lg);
+  padding:56px;
+  overflow:hidden;
+  isolation:isolate;
+  background:linear-gradient(135deg,#1F5AFF 0%,#1A3CD9 55%,#0F2B99 100%);
+  color:#FFFFFF;
+  display:grid;
+  grid-template-columns:1.1fr .9fr;
+  gap:44px;
+  align-items:center;
+  box-shadow:var(--shadow-blue);
+}
+.contact-banner::before{
+  content:'';
+  position:absolute;
+  inset:0;
+  background:radial-gradient(circle at 80% 20%,rgba(96,165,250,.4),transparent 55%);
+  z-index:0;
+}
+.contact-banner > *{position:relative;z-index:1}
+.contact-banner h2{
+  color:#FFFFFF;
+  font-size:clamp(30px,3.8vw,46px);
+  margin-bottom:16px;
+}
+.contact-banner h2 span{color:#B8CCFF;font-weight:800}
+.contact-banner .lead{
+  color:rgba(255,255,255,.82);
+  max-width:440px;
+  font-size:16px;
+}
+.contact-actions{
+  display:flex;
+  flex-direction:column;
+  gap:14px;
+  margin-top:32px;
+  max-width:380px;
+}
+.contact-actions .btn-wa{
+  background:linear-gradient(135deg,#25D366,#0E8A3B);
+  box-shadow:0 16px 34px -12px rgba(37,211,102,.6),0 0 0 1px rgba(255,255,255,.08) inset;
+  font-size:16px;
+  padding:18px 28px;
+}
+.contact-actions .btn-wa:hover{
+  background:linear-gradient(135deg,#2EE572,#128C3D);
+  box-shadow:0 20px 40px -12px rgba(37,211,102,.75),0 0 0 1px rgba(255,255,255,.12) inset;
+}
+.contact-actions .btn-white{
+  background:rgba(255,255,255,.1);
+  color:#FFFFFF;
+  border:1px solid rgba(255,255,255,.28);
+  backdrop-filter:blur(8px);
+}
+.contact-actions .btn-white:hover{background:rgba(255,255,255,.16);border-color:rgba(255,255,255,.5)}
+
+.contact-info{
+  display:grid;
+  grid-template-columns:1fr;
+  gap:14px;
+  margin-top:28px;
+  max-width:380px;
+}
+.contact-info .row{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  font-size:14px;
+  color:rgba(255,255,255,.85);
+}
+.contact-info .row svg{width:18px;height:18px;color:#B8CCFF;flex-shrink:0}
+.contact-info strong{color:#FFFFFF;font-weight:600}
+
+/* Contact art */
+.contact-art-wrap{
+  position:relative;
+  aspect-ratio:1/1;
+  border-radius:var(--r-lg);
+  overflow:hidden;
+  background:rgba(15,30,74,.35);
+  border:1px solid rgba(255,255,255,.12);
+  box-shadow:0 20px 60px -20px rgba(0,0,0,.4);
+}
+.contact-art-wrap svg{position:absolute;inset:0;width:100%;height:100%}
+.contact-art-wrap::after{
+  content:'';
+  position:absolute;inset:0;
+  background:linear-gradient(180deg,transparent 40%,rgba(15,30,74,.6));
+  pointer-events:none;
+}
+
+/* ============ FLOATING WA ============ */
+.wa-float{
+  position:fixed;
+  right:22px;
+  bottom:22px;
+  z-index:50;
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  padding:14px 20px;
+  border-radius:var(--r-pill);
+  background:linear-gradient(135deg,#25D366,#0E8A3B);
+  color:#FFFFFF;
+  font-weight:700;
+  font-size:14px;
+  box-shadow:0 12px 30px -8px rgba(37,211,102,.6),0 4px 10px rgba(0,0,0,.15);
+  transition:transform .3s var(--ease),box-shadow .3s var(--ease);
+}
+.wa-float:hover{transform:translateY(-3px) scale(1.03);box-shadow:0 18px 40px -10px rgba(37,211,102,.7)}
+.wa-float svg{width:22px;height:22px}
+.wa-float .wa-text{display:inline}
+@keyframes waPulse{
+  0%{box-shadow:0 12px 30px -8px rgba(37,211,102,.6),0 0 0 0 rgba(37,211,102,.55)}
+  70%{box-shadow:0 12px 30px -8px rgba(37,211,102,.6),0 0 0 16px rgba(37,211,102,0)}
+  100%{box-shadow:0 12px 30px -8px rgba(37,211,102,.6),0 0 0 0 rgba(37,211,102,0)}
+}
+.wa-float{animation:waPulse 2.4s infinite}
+
+/* ============ REVEAL ============ */
+.reveal{
+  opacity:0;
+  transform:translateY(20px);
+  transition:opacity .7s var(--ease),transform .7s var(--ease);
+}
+.reveal.is-visible{opacity:1;transform:translateY(0)}
+
+/* ============ RESPONSIVE ============ */
+@media (max-width:980px){
+  section{padding:72px 0}
+  .hero{padding:56px 0 72px}
+  .hero-grid{grid-template-columns:1fr;gap:36px}
+  .hero-art-wrap{aspect-ratio:4/5;max-height:520px}
+  .services-grid{grid-template-columns:1fr 1fr}
+  .price-card{grid-template-columns:1fr;padding:28px}
+  .price-card .price-actions{align-items:stretch;width:100%}
+  .price-card .price-actions .btn{width:100%}
+  .why-grid{grid-template-columns:1fr}
+  .why-navy{grid-template-columns:1fr;padding:36px}
+  .contact-banner{grid-template-columns:1fr;padding:36px}
+  .contact-art-wrap{max-height:420px;aspect-ratio:16/12}
+}
+@media (max-width:640px){
+  section{padding:56px 0}
+  .hero{padding:40px 0 56px}
+  h1{font-size:clamp(32px,8vw,44px)}
+  h2{font-size:clamp(26px,6.5vw,34px)}
+  h3{font-size:20px}
+  .container{padding:0 18px}
+  .services-grid{grid-template-columns:1fr}
+  .hero-actions .btn{width:100%}
+  .why-col{padding:26px}
+  .why-navy{padding:28px}
+  .contact-banner{padding:28px}
+  .contact-actions{max-width:none}
+  .contact-info{max-width:none}
+  .price-card{padding:24px}
+  .wa-float{padding:12px}
+  .wa-float .wa-text{display:none}
+  .hero-mini{padding:14px 16px}
+  .hero-badge{padding:10px 14px}
+}
+
+/* ============ REDUCED MOTION ============ */
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{
+    animation-duration:.01ms !important;
+    animation-iteration-count:1 !important;
+    transition-duration:.01ms !important;
+    scroll-behavior:auto !important;
+  }
+  .reveal{opacity:1;transform:none}
+  .card:hover{transform:none}
+  .btn:hover{transform:none}
+}
+</style>
+</head>
+<body>
+
+<!-- ============================================
+     BLOCK 01 — HERO (AIDA: Attention)
+     ============================================ -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">Стоматология в Махачкале</span>
+        <h1>
+          Стоматология, которой <span class="accent">доверяют</span> без страха
+        </h1>
+        <p class="lead">
+          Современное оборудование, врачи с опытом и лечение без боли.
+          Имплантация «под ключ» — от <strong>29 700 ₽</strong>, рассрочка 0% до 9 месяцев.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-wa" href="https://wa.me/79285740240" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.9 11.9 0 0 0 12.05 0C5.5 0 .17 5.33.17 11.88c0 2.1.55 4.15 1.6 5.96L0 24l6.3-1.65a11.85 11.85 0 0 0 5.74 1.47h.01c6.55 0 11.88-5.33 11.88-11.88 0-3.17-1.24-6.15-3.41-8.46ZM12.05 21.8h-.01a9.86 9.86 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.83 9.83 0 0 1-1.5-5.28c0-5.44 4.43-9.86 9.88-9.86 2.64 0 5.12 1.03 6.98 2.9a9.8 9.8 0 0 1 2.9 6.98c0 5.44-4.43 9.88-9.88 9.88Zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.76-1.66-2.06-.17-.3-.02-.46.13-.61.14-.14.3-.35.45-.53.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51l-.57-.01c-.2 0-.52.07-.79.37-.27.3-1.03 1.01-1.03 2.46 0 1.45 1.05 2.85 1.2 3.05.15.2 2.07 3.16 5.02 4.43.7.3 1.25.48 1.68.62.7.22 1.35.19 1.85.11.56-.08 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/></svg>
+            Записаться в WhatsApp
+          </a>
+          <a class="btn btn-ghost" href="tel:+79285740240">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.09 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.37 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.33 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
+            Позвонить
+          </a>
+        </div>
+
+        <div class="hero-meta">
+          <div class="hero-mini">
+            <span class="num accent">4.7 ★</span>
+            <span class="lbl">рейтинг на агрегаторах</span>
+          </div>
+          <div class="hero-mini">
+            <span class="num">0%</span>
+            <span class="lbl">рассрочка до 9 месяцев</span>
+          </div>
+          <div class="hero-mini">
+            <span class="num">КТ</span>
+            <span class="lbl">итальянское оборудование</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-art-wrap" aria-hidden="true">
+        <svg viewBox="0 0 600 720" preserveAspectRatio="xMidYMid slice">
+          <defs>
+            <radialGradient id="heroGlow" cx="50%" cy="42%" r="70%">
+              <stop offset="0%" stop-color="#1F5AFF" stop-opacity=".55"/>
+              <stop offset="55%" stop-color="#0F1E4A" stop-opacity=".9"/>
+              <stop offset="100%" stop-color="#0F1E4A"/>
+            </radialGradient>
+            <linearGradient id="chairBody" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#3150A6"/>
+              <stop offset="1" stop-color="#0F1E4A"/>
+            </linearGradient>
+            <linearGradient id="chairTop" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#4A6BCB"/>
+              <stop offset="1" stop-color="#1A2A5C"/>
+            </linearGradient>
+            <linearGradient id="glassPanel" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#FFFFFF" stop-opacity=".22"/>
+              <stop offset="1" stop-color="#FFFFFF" stop-opacity=".02"/>
+            </linearGradient>
+            <linearGradient id="lampGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#8FB4FF"/>
+              <stop offset="1" stop-color="#1F5AFF"/>
+            </linearGradient>
+            <linearGradient id="beamGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#60A5FA" stop-opacity=".55"/>
+              <stop offset="1" stop-color="#60A5FA" stop-opacity="0"/>
+            </linearGradient>
+            <linearGradient id="implantGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#E8F0FF"/>
+              <stop offset="1" stop-color="#60A5FA"/>
+            </linearGradient>
+            <filter id="softShadow" x="-30%" y="-30%" width="160%" height="160%">
+              <feGaussianBlur in="SourceAlpha" stdDeviation="14"/>
+              <feOffset dx="0" dy="18"/>
+              <feComponentTransfer><feFuncA type="linear" slope=".55"/></feComponentTransfer>
+              <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+            </filter>
+          </defs>
+
+          <rect width="600" height="720" fill="url(#heroGlow)"/>
+
+          <!-- glow -->
+          <circle cx="300" cy="330" r="220" fill="#1F5AFF" opacity=".18"/>
+          <circle cx="300" cy="330" r="120" fill="#1F5AFF" opacity=".12"/>
+
+          <!-- grid lines ambient -->
+          <g opacity=".08" stroke="#FFFFFF" stroke-width="1">
+            <path d="M0 260 L600 200"/>
+            <path d="M0 460 L600 400"/>
+            <path d="M120 0 L120 720"/>
+            <path d="M480 0 L480 720"/>
+          </g>
+
+          <!-- glass backdrop panel -->
+          <g>
+            <polygon points="70,180 320,120 530,210 280,270" fill="url(#glassPanel)" stroke="#FFFFFF" stroke-opacity=".12"/>
+            <polygon points="70,180 280,270 280,330 70,240" fill="#FFFFFF" fill-opacity=".03"/>
+            <polygon points="280,270 530,210 530,270 280,330" fill="#FFFFFF" fill-opacity=".02"/>
+          </g>
+
+          <!-- lamp arm -->
+          <g opacity=".8" stroke="#1F5AFF" stroke-width="3" stroke-linecap="round" fill="none">
+            <path d="M 470 250 Q 500 200 460 160"/>
+          </g>
+
+          <!-- lamp head -->
+          <g filter="url(#softShadow)">
+            <path d="M 380 170 Q 380 130 420 130 L 500 130 Q 540 130 540 170 L 520 210 L 400 210 Z" fill="url(#lampGrad)"/>
+            <ellipse cx="460" cy="208" rx="60" ry="10" fill="#8FB4FF"/>
+          </g>
+
+          <!-- light beam -->
+          <polygon points="410,210 510,210 570,520 350,520" fill="url(#beamGrad)" opacity=".55"/>
+
+          <!-- Dental chair stylized -->
+          <g filter="url(#softShadow)">
+            <!-- base shadow -->
+            <ellipse cx="300" cy="610" rx="180" ry="22" fill="#000" opacity=".45"/>
+
+            <!-- base column -->
+            <rect x="270" y="510" width="60" height="90" rx="10" fill="#1A2A5C"/>
+            <ellipse cx="300" cy="605" rx="90" ry="14" fill="#0F1E4A"/>
+
+            <!-- chair body -->
+            <path d="M 150 380 Q 150 340 210 340 L 400 340 Q 450 340 450 380 L 450 440 Q 450 480 400 480 L 210 480 Q 150 480 150 440 Z" fill="url(#chairBody)"/>
+
+            <!-- seat top highlight -->
+            <path d="M 160 350 Q 200 344 300 344 L 400 344 Q 440 344 440 380 L 440 400 L 160 400 Z" fill="url(#chairTop)" opacity=".8"/>
+
+            <!-- headrest -->
+            <path d="M 140 340 Q 130 290 170 285 L 220 285 Q 240 285 240 305 L 240 340 Z" fill="#1A2A5C"/>
+            <path d="M 148 330 Q 142 300 172 298 L 214 298 Q 228 298 228 312 L 228 330 Z" fill="#3150A6" opacity=".7"/>
+
+            <!-- armrest -->
+            <path d="M 155 400 L 240 400 L 240 420 L 155 420 Z" fill="#0F1E4A" opacity=".6"/>
+
+            <!-- control panel -->
+            <rect x="380" y="360" width="44" height="60" rx="8" fill="#0F1E4A" stroke="#60A5FA" stroke-opacity=".3"/>
+            <circle cx="402" cy="382" r="4" fill="#60A5FA"/>
+            <circle cx="402" cy="398" r="4" fill="#25D366"/>
+            <circle cx="402" cy="414" r="4" fill="#1F5AFF"/>
+          </g>
+
+          <!-- Floating tooth -->
+          <g transform="translate(180 250)" filter="url(#softShadow)">
+            <path d="M 40 0 Q 80 0 80 40 Q 80 72 66 98 Q 60 118 50 118 Q 42 118 42 105 L 42 86 Q 40 76 32 76 Q 24 76 22 86 L 22 105 Q 22 118 14 118 Q 4 118 -3 98 Q -17 72 -17 40 Q -17 0 22 0 Z" fill="#FFFFFF" opacity=".95"/>
+            <circle cx="32" cy="46" r="5" fill="#1F5AFF" opacity=".5"/>
+            <path d="M 8 46 Q 20 38 32 46" stroke="#1F5AFF" stroke-width="1.4" fill="none" opacity=".35"/>
+          </g>
+
+          <!-- Floating implant -->
+          <g transform="translate(455 400)" filter="url(#softShadow)">
+            <circle cx="26" cy="-14" r="16" fill="url(#implantGrad)"/>
+            <circle cx="26" cy="-14" r="8" fill="#FFFFFF" opacity=".55"/>
+            <rect x="6" y="4" width="40" height="80" rx="10" fill="url(#implantGrad)"/>
+            <rect x="10" y="8" width="32" height="14" rx="4" fill="#1F5AFF" opacity=".35"/>
+            <g stroke="#1F5AFF" stroke-opacity=".55" stroke-width="1.6" stroke-linecap="round">
+              <path d="M 12 30 L 40 30"/>
+              <path d="M 12 40 L 40 40"/>
+              <path d="M 12 50 L 40 50"/>
+              <path d="M 12 60 L 40 60"/>
+              <path d="M 12 70 L 40 70"/>
+            </g>
+          </g>
+
+          <!-- Small floating sparkles -->
+          <g fill="#60A5FA" opacity=".55">
+            <circle cx="120" cy="130" r="3"/>
+            <circle cx="520" cy="330" r="4"/>
+            <circle cx="90" cy="460" r="2.5"/>
+            <circle cx="560" cy="540" r="3"/>
+          </g>
+
+          <!-- Rating badge (blur glass) -->
+          <g transform="translate(40 580)">
+            <rect width="230" height="72" rx="18" fill="#FFFFFF" fill-opacity=".12" stroke="#FFFFFF" stroke-opacity=".22"/>
+            <text x="22" y="32" font-family="Manrope, sans-serif" font-size="26" font-weight="800" fill="#FFFFFF" letter-spacing="-.02em">4.7</text>
+            <text x="66" y="32" font-family="Manrope, sans-serif" font-size="18" font-weight="700" fill="#FFD166">★★★★★</text>
+            <text x="22" y="54" font-family="Manrope, sans-serif" font-size="12" font-weight="600" fill="#FFFFFF" opacity=".72">22 оценки пациентов</text>
+          </g>
+        </svg>
+
+        <div class="hero-badge">
+          <div>
+            <div class="rating">4.7 <span class="stars">★★★★★</span></div>
+            <span class="sub">22 оценки пациентов</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     BLOCK 02 — SERVICES (AIDA: Interest)
+     ============================================ -->
+<section class="services">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Направления</span>
+      <h2>Полный спектр — <span class="accent">от чистки до имплантации</span></h2>
+      <p class="lead" style="margin-top:20px">
+        Терапия, хирургия, ортодонтия, ортопедия и детский приём — в одном кабинете,
+        с одним планом лечения и понятными сроками.
+      </p>
+    </div>
+
+    <div class="services-grid">
+      <!-- CARD 1 -->
+      <article class="card service-card reveal">
+        <svg class="card-art" viewBox="0 0 200 200" aria-hidden="true">
+          <defs>
+            <linearGradient id="toothGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#1F5AFF"/><stop offset="1" stop-color="#0F1E4A"/>
+            </linearGradient>
+          </defs>
+          <path d="M 100 20 Q 160 20 160 80 Q 160 130 140 165 Q 130 190 118 190 Q 108 190 108 172 L 108 140 Q 105 128 100 128 Q 95 128 92 140 L 92 172 Q 92 190 82 190 Q 70 190 60 165 Q 40 130 40 80 Q 40 20 100 20 Z" fill="url(#toothGrad)"/>
+          <circle cx="100" cy="85" r="10" fill="#FFFFFF" opacity=".5"/>
+        </svg>
+        <span class="kicker">Терапия и гигиена</span>
+        <h3>Лечение и профилактика</h3>
+        <ul class="bullets">
+          <li class="bullet">
+            <span class="bullet-mark mark-blue">01</span>
+            <div><strong>Кариес и пульпит</strong> — лечение под микроскопом, без боли</div>
+          </li>
+          <li class="bullet">
+            <span class="bullet-mark mark-blue">02</span>
+            <div><strong>Ультразвуковая чистка</strong> — снятие налёта и камня за визит</div>
+          </li>
+          <li class="bullet">
+            <span class="bullet-mark mark-blue">03</span>
+            <div><strong>Отбеливание</strong> — безопасные протоколы без чувствительности</div>
+          </li>
+        </ul>
+        <div class="foot">
+          <span class="foot-label">Приём с диагностикой</span>
+          <span class="circle-arrow" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+          </span>
+        </div>
+      </article>
+
+      <!-- CARD 2 -->
+      <article class="card service-card reveal">
+        <svg class="card-art" viewBox="0 0 200 200" aria-hidden="true">
+          <defs>
+            <linearGradient id="impGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#1F5AFF"/><stop offset="1" stop-color="#0F1E4A"/>
+            </linearGradient>
+          </defs>
+          <circle cx="100" cy="34" r="26" fill="url(#impGrad)"/>
+          <circle cx="100" cy="34" r="12" fill="#FFFFFF" opacity=".55"/>
+          <rect x="64" y="70" width="72" height="110" rx="18" fill="url(#impGrad)"/>
+          <g stroke="#FFFFFF" stroke-opacity=".55" stroke-width="3" stroke-linecap="round">
+            <path d="M 74 96 L 126 96"/>
+            <path d="M 74 112 L 126 112"/>
+            <path d="M 74 128 L 126 128"/>
+            <path d="M 74 144 L 126 144"/>
+          </g>
+        </svg>
+        <span class="kicker">Имплантация · ортопедия</span>
+        <h3>Имплантация и протезирование</h3>
+        <ul class="bullets">
+          <li class="bullet">
+            <span class="bullet-mark mark-blue">01</span>
+            <div><strong>Импланты Dentium</strong> — с гарантией производителя</div>
+          </li>
+          <li class="bullet">
+            <span class="bullet-mark mark-blue">02</span>
+            <div><strong>Коронки из диоксида циркония</strong> — эстетика и прочность</div>
+          </li>
+          <li class="bullet">
+            <span class="bullet-mark mark-blue">03</span>
+            <div><strong>Съёмные протезы</strong> — нейлон и металлокерамика</div>
+          </li>
+        </ul>
+        <div class="foot">
+          <span class="foot-label">Имплантация «под ключ»</span>
+          <span class="circle-arrow" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+          </span>
+        </div>
+      </article>
+
+      <!-- CARD 3 -->
+      <article class="card service-card reveal">
+        <svg class="card-art" viewBox="0 0 200 200" aria-hidden="true">
+          <defs>
+            <linearGradient id="braceGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#1F5AFF"/><stop offset="1" stop-color="#0F1E4A"/>
+            </linearGradient>
+          </defs>
+          <path d="M 20 80 Q 100 40 180 80" stroke="url(#braceGrad)" stroke-width="6" fill="none" stroke-linecap="round"/>
+          <g fill="url(#braceGrad)">
+            <rect x="34" y="66" width="20" height="20" rx="4"/>
+            <rect x="74" y="54" width="20" height="20" rx="4"/>
+            <rect x="114" y="54" width="20" height="20" rx="4"/>
+            <rect x="154" y="66" width="20" height="20" rx="4"/>
+          </g>
+          <path d="M 20 140 Q 100 100 180 140" stroke="url(#braceGrad)" stroke-width="6" fill="none" stroke-linecap="round" opacity=".55"/>
+        </svg>
+        <span class="kicker">Ортодонтия · хирургия</span>
+        <h3>Ортодонтия и хирургия</h3>
+        <ul class="bullets">
+          <li class="bullet">
+            <span class="bullet-mark mark-blue">01</span>
+            <div><strong>Брекет-системы</strong> — исправление прикуса в любом возрасте</div>
+          </li>
+          <li class="bullet">
+            <span class="bullet-mark mark-blue">02</span>
+            <div><strong>Удаление зубов</strong> — атравматично, с анестезией</div>
+          </li>
+          <li class="bullet">
+            <span class="bullet-mark mark-blue">03</span>
+            <div><strong>Детский приём</strong> — адаптация и лечение в игровой форме</div>
+          </li>
+        </ul>
+        <div class="foot">
+          <span class="foot-label">Консультация хирурга</span>
+          <span class="circle-arrow" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+          </span>
+        </div>
+      </article>
+
+      <!-- PRICE CARD (Wide, Pattern E) -->
+      <article class="price-card reveal">
+        <div>
+          <span class="kicker">Акция месяца</span>
+          <h3>Имплантация «под ключ»</h3>
+          <p class="price-note">Имплант Dentium + операция + формирователь. Фиксированная цена, без скрытых доплат.</p>
+        </div>
+        <div>
+          <div class="price"><small>от</small>29 700 <small style="font-size:.34em">₽</small></div>
+          <div class="price-note">Беспроцентная рассрочка от клиники до 9 месяцев.</div>
+        </div>
+        <div class="price-actions">
+          <a class="btn btn-wa" href="https://wa.me/79285740240" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.9 11.9 0 0 0 12.05 0C5.5 0 .17 5.33.17 11.88c0 2.1.55 4.15 1.6 5.96L0 24l6.3-1.65a11.85 11.85 0 0 0 5.74 1.47h.01c6.55 0 11.88-5.33 11.88-11.88 0-3.17-1.24-6.15-3.41-8.46ZM12.05 21.8h-.01a9.86 9.86 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.83 9.83 0 0 1-1.5-5.28c0-5.44 4.43-9.86 9.88-9.86 2.64 0 5.12 1.03 6.98 2.9a9.8 9.8 0 0 1 2.9 6.98c0 5.44-4.43 9.88-9.88 9.88Zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.76-1.66-2.06-.17-.3-.02-.46.13-.61.14-.14.3-.35.45-.53.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51l-.57-.01c-.2 0-.52.07-.79.37-.27.3-1.03 1.01-1.03 2.46 0 1.45 1.05 2.85 1.2 3.05.15.2 2.07 3.16 5.02 4.43.7.3 1.25.48 1.68.62.7.22 1.35.19 1.85.11.56-.08 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/></svg>
+            Уточнить в WhatsApp
+          </a>
+          <a class="btn btn-ghost" href="#contact">Все акции</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     BLOCK 03 — WHY SIRIUS (AIDA: Desire)
+     ============================================ -->
+<section class="why">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Почему «Сириус»</span>
+      <h2>Откладывать лечение — <span class="accent">дороже, чем лечить</span></h2>
+      <p class="lead" style="margin-top:20px">
+        Мы убираем три главных страха пациентов: боль, неясную цену и «неизвестно, что будет».
+      </p>
+    </div>
+
+    <div class="why-grid">
+      <!-- PAIN -->
+      <div class="why-col pain reveal">
+        <svg class="why-art" viewBox="0 0 220 220" aria-hidden="true">
+          <path d="M 110 20 Q 170 20 170 90 Q 170 140 150 175 Q 140 200 126 200 Q 116 200 116 182 L 116 148 Q 113 138 110 138 Q 107 138 104 148 L 104 182 Q 104 200 94 200 Q 80 200 70 175 Q 50 140 50 90 Q 50 20 110 20 Z" fill="#EF4444"/>
+          <circle cx="90" cy="90" r="6" fill="#FFFFFF" opacity=".6"/>
+          <circle cx="130" cy="90" r="6" fill="#FFFFFF" opacity=".6"/>
+          <path d="M 88 120 Q 110 100 132 120" stroke="#FFFFFF" stroke-width="4" fill="none" stroke-linecap="round" opacity=".7"/>
+        </svg>
+        <div class="why-head">
+          <span class="badge-tag">Проблема</span>
+        </div>
+        <h3>Страх стоматологии откладывает лечение</h3>
+        <ul class="bullets">
+          <li class="bullet">
+            <span class="bullet-mark mark-red">
+              <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M2 6h8"/></svg>
+            </span>
+            <div><strong>Теряется зуб</strong> — имплантация позже выходит дороже</div>
+          </li>
+          <li class="bullet">
+            <span class="bullet-mark mark-red">
+              <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M2 6h8"/></svg>
+            </span>
+            <div><strong>Боль и дискомфорт</strong> — лечение затягивается на месяцы</div>
+          </li>
+          <li class="bullet">
+            <span class="bullet-mark mark-red">
+              <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M2 6h8"/></svg>
+            </span>
+            <div><strong>Неясная цена</strong> — страх скрытых доплат и «сюрпризов»</div>
+          </li>
+        </ul>
+      </div>
+
+      <!-- GAIN -->
+      <div class="why-col gain reveal">
+        <svg class="why-art" viewBox="0 0 220 220" aria-hidden="true">
+          <path d="M 110 20 Q 170 20 170 90 Q 170 140 150 175 Q 140 200 126 200 Q 116 200 116 182 L 116 148 Q 113 138 110 138 Q 107 138 104 148 L 104 182 Q 104 200 94 200 Q 80 200 70 175 Q 50 140 50 90 Q 50 20 110 20 Z" fill="#10B981"/>
+          <path d="M 82 105 L 102 125 L 138 88" stroke="#FFFFFF" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <div class="why-head">
+          <span class="badge-tag">Решение</span>
+        </div>
+        <h3>В «Сириусе» лечение предсказуемо</h3>
+        <ul class="bullets">
+          <li class="bullet">
+            <span class="bullet-mark mark-green">
+              <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6.5 5 9.5 10 3"/></svg>
+            </span>
+            <div><strong>КТ на итальянском оборудовании</strong> — точный диагноз за один визит</div>
+          </li>
+          <li class="bullet">
+            <span class="bullet-mark mark-green">
+              <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6.5 5 9.5 10 3"/></svg>
+            </span>
+            <div><strong>План лечения с суммами</strong> — без сюрпризов и доплат</div>
+          </li>
+          <li class="bullet">
+            <span class="bullet-mark mark-green">
+              <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6.5 5 9.5 10 3"/></svg>
+            </span>
+            <div><strong>Рассрочка 0%</strong> — от клиники, до 9 месяцев</div>
+          </li>
+        </ul>
+      </div>
+
+      <!-- NAVY ANCHOR (единственная на странице) -->
+      <div class="why-navy reveal">
+        <svg class="navy-art" viewBox="0 0 400 400" aria-hidden="true">
+          <g stroke="#60A5FA" stroke-opacity=".35" stroke-width="1.5" fill="none">
+            <circle cx="200" cy="200" r="160"/>
+            <circle cx="200" cy="200" r="110"/>
+            <circle cx="200" cy="200" r="60"/>
+            <path d="M40 200 L360 200"/>
+            <path d="M200 40 L200 360"/>
+            <path d="M86 86 L314 314"/>
+            <path d="M314 86 L86 314"/>
+          </g>
+          <g fill="#60A5FA" opacity=".8">
+            <circle cx="200" cy="40" r="6"/>
+            <circle cx="360" cy="200" r="6"/>
+            <circle cx="200" cy="360" r="6"/>
+            <circle cx="40" cy="200" r="6"/>
+            <circle cx="314" cy="86" r="4"/>
+            <circle cx="86" cy="314" r="4"/>
+            <circle cx="86" cy="86" r="4"/>
+            <circle cx="314" cy="314" r="4"/>
+          </g>
+        </svg>
+
+        <div>
+          <div class="hero-num">
+            4.7 <span class="stars">★★★★★</span>
+          </div>
+          <p class="num-sub">
+            Средняя оценка пациентов на независимых агрегаторах.
+            Безболезненно, современно, внимательно — это то, что чаще всего пишут в отзывах.
+          </p>
+        </div>
+
+        <div class="navy-points">
+          <div class="navy-point">
+            <span class="bullet-mark mark-sky">
+              <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6.5 5 9.5 10 3"/></svg>
+            </span>
+            <div>
+              <strong>Без боли</strong>
+              <span>Анестезия и микроскоп — комфорт в каждом этапе</span>
+            </div>
+          </div>
+          <div class="navy-point">
+            <span class="bullet-mark mark-sky">
+              <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6.5 5 9.5 10 3"/></svg>
+            </span>
+            <div>
+              <strong>Современно</strong>
+              <span>КТ, фотопротокол, итальянское оборудование</span>
+            </div>
+          </div>
+          <div class="navy-point">
+            <span class="bullet-mark mark-sky">
+              <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6.5 5 9.5 10 3"/></svg>
+            </span>
+            <div>
+              <strong>Рядом</strong>
+              <span>пр. Гамидова, 49 к8 — 1 этаж, удобная парковка</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     BLOCK 04 — CONTACT (AIDA: Action)
+     ============================================ -->
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="contact-banner reveal">
+      <div>
+        <span class="eyebrow white">Запись на приём</span>
+        <h2>Запишитесь на консультацию <span>сегодня</span></h2>
+        <p class="lead">
+          Ответим в WhatsApp в течение рабочего дня, подберём удобное время
+          и подскажем, с чего начать именно в вашем случае.
+        </p>
+
+        <div class="contact-actions">
+          <a class="btn btn-wa" href="https://wa.me/79285740240" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.9 11.9 0 0 0 12.05 0C5.5 0 .17 5.33.17 11.88c0 2.1.55 4.15 1.6 5.96L0 24l6.3-1.65a11.85 11.85 0 0 0 5.74 1.47h.01c6.55 0 11.88-5.33 11.88-11.88 0-3.17-1.24-6.15-3.41-8.46ZM12.05 21.8h-.01a9.86 9.86 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.83 9.83 0 0 1-1.5-5.28c0-5.44 4.43-9.86 9.88-9.86 2.64 0 5.12 1.03 6.98 2.9a9.8 9.8 0 0 1 2.9 6.98c0 5.44-4.43 9.88-9.88 9.88Zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.76-1.66-2.06-.17-.3-.02-.46.13-.61.14-.14.3-.35.45-.53.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51l-.57-.01c-.2 0-.52.07-.79.37-.27.3-1.03 1.01-1.03 2.46 0 1.45 1.05 2.85 1.2 3.05.15.2 2.07 3.16 5.02 4.43.7.3 1.25.48 1.68.62.7.22 1.35.19 1.85.11.56-.08 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/></svg>
+            Написать в WhatsApp
+          </a>
+          <a class="btn btn-white" href="tel:+79285740240">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.09 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.37 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.33 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
+            +7 (928) 574-02-40
+          </a>
+        </div>
+
+        <div class="contact-info">
+          <div class="row">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span><strong>пр. Гамидова, 49 к8</strong> — 1 этаж, Махачкала</span>
+          </div>
+          <div class="row">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            <span><strong>Пн–пт</strong> 10:00–19:00 · <strong>Сб</strong> 10:00–15:00</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-art-wrap" aria-hidden="true">
+        <svg viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice">
+          <defs>
+            <radialGradient id="cGlow" cx="50%" cy="40%" r="70%">
+              <stop offset="0" stop-color="#1F5AFF" stop-opacity=".9"/>
+              <stop offset="70%" stop-color="#0F2B99" stop-opacity="1"/>
+              <stop offset="100%" stop-color="#0F1E4A"/>
+            </radialGradient>
+            <linearGradient id="toothBright" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#FFFFFF"/>
+              <stop offset="1" stop-color="#B8CCFF"/>
+            </linearGradient>
+            <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
+              <feGaussianBlur in="SourceAlpha" stdDeviation="10"/>
+              <feOffset dx="0" dy="0"/>
+              <feComponentTransfer><feFuncA type="linear" slope=".7"/></feComponentTransfer>
+              <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+            </filter>
+          </defs>
+
+          <rect width="400" height="400" fill="url(#cGlow)"/>
+
+          <!-- ambient rings -->
+          <g stroke="#60A5FA" stroke-opacity=".22" stroke-width="1.2" fill="none">
+            <circle cx="200" cy="200" r="170"/>
+            <circle cx="200" cy="200" r="130"/>
+            <circle cx="200" cy="200" r="90"/>
+          </g>
+
+          <!-- big tooth silhouette -->
+          <g filter="url(#softGlow)">
+            <path d="M 200 60 Q 280 60 280 160 Q 280 230 255 280 Q 240 320 222 320 Q 208 320 208 296 L 208 250 Q 205 234 200 234 Q 195 234 192 250 L 192 296 Q 192 320 178 320 Q 160 320 145 280 Q 120 230 120 160 Q 120 60 200 60 Z" fill="url(#toothBright)" opacity=".92"/>
+            <circle cx="200" cy="160" r="14" fill="#1F5AFF" opacity=".35"/>
+          </g>
+
+          <!-- sparkles -->
+          <g fill="#FFFFFF" opacity=".9">
+            <circle cx="110" cy="110" r="4"/>
+            <circle cx="290" cy="120" r="3"/>
+            <circle cx="310" cy="280" r="5"/>
+            <circle cx="90" cy="290" r="3"/>
+          </g>
+
+          <!-- small cross mark -->
+          <g transform="translate(280 60)" stroke="#60A5FA" stroke-width="3" stroke-linecap="round" opacity=".85">
+            <path d="M 0 0 L 20 0 M 10 -10 L 10 10"/>
+          </g>
+
+          <text x="200" y="360" text-anchor="middle" font-family="Manrope, sans-serif" font-size="14" font-weight="700" letter-spacing=".18em" fill="#B8CCFF" opacity=".85">СИРИУС · СТОМАТОЛОГИЯ</text>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     FLOATING WHATSAPP
+     ============================================ -->
+<a class="wa-float" href="https://wa.me/79285740240" target="_blank" rel="noopener" aria-label="Написать в WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.9 11.9 0 0 0 12.05 0C5.5 0 .17 5.33.17 11.88c0 2.1.55 4.15 1.6 5.96L0 24l6.3-1.65a11.85 11.85 0 0 0 5.74 1.47h.01c6.55 0 11.88-5.33 11.88-11.88 0-3.17-1.24-6.15-3.41-8.46ZM12.05 21.8h-.01a9.86 9.86 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.83 9.83 0 0 1-1.5-5.28c0-5.44 4.43-9.86 9.88-9.86 2.64 0 5.12 1.03 6.98 2.9a9.8 9.8 0 0 1 2.9 6.98c0 5.44-4.43 9.88-9.88 9.88Zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.76-1.66-2.06-.17-.3-.02-.46.13-.61.14-.14.3-.35.45-.53.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51l-.57-.01c-.2 0-.52.07-.79.37-.27.3-1.03 1.01-1.03 2.46 0 1.45 1.05 2.85 1.2 3.05.15.2 2.07 3.16 5.02 4.43.7.3 1.25.48 1.68.62.7.22 1.35.19 1.85.11.56-.08 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/></svg>
+  <span class="wa-text">WhatsApp</span>
+</a>
+
+<script>
+(function(){
+  // Scroll reveal
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e, i){
+        if (e.isIntersecting){
+          var delay = e.target.dataset.delay ? parseInt(e.target.dataset.delay,10) : 0;
+          setTimeout(function(){ e.target.classList.add('is-visible'); }, delay);
+          io.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+
+    document.querySelectorAll('.reveal').forEach(function(el, idx){
+      el.dataset.delay = String((idx % 4) * 80);
+      io.observe(el);
+    });
+  } else {
+    document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('is-visible'); });
+  }
+
+  // Respect prefers-reduced-motion — remove pulse
+  try {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+      var wa = document.querySelector('.wa-float');
+      if (wa) wa.style.animation = 'none';
+    }
+  } catch(e){}
+})();
+</script>
+
+</body>
+</html>
